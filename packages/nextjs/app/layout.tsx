@@ -16,6 +16,7 @@ const ScaffoldStarkApp = ({ children }: { children: React.ReactNode }) => {
         <ThemeProvider enableSystem>
           <ScaffoldStarkAppWithProviders>
             {children}
+        
           </ScaffoldStarkAppWithProviders>
         </ThemeProvider>
       </body>
